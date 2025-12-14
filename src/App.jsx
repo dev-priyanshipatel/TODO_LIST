@@ -133,7 +133,7 @@
                             {task.priority} Priority
                           </button>
                           <button
-                            className="btn btn-info text-white fs-5"
+                            className="btn btn-info text-white"
                             onClick={() => {
                               handleUpdateTask(
                                 task.taskName,
@@ -145,7 +145,7 @@
                             <i className="ri-edit-line"></i>
                           </button>
                           <button
-                            className="btn btn-danger fs-5"
+                            className="btn btn-danger"
                             onClick={() => {
                               handleDeleteTask(task.id);
                             }}
