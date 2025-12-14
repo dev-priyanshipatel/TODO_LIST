@@ -1,16 +1,81 @@
-# React + Vite
+# To-Do List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive **To-Do List application** built with **React** and **Vite**, featuring task add, edit, delete, priority coloring, validation, and SweetAlert2 toast notifications for better user feedback.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔍 Overview
 
-## React Compiler
+This project is a simple yet functional To-Do List built to practice React concepts such as:
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- State management with `useState`
+- Manipulating forms with `useRef`
+- Conditional UI rendering
+- Toast notifications using SweetAlert2
+- Dynamic styling based on task priority
 
-## Expanding the ESLint configuration
+It allows users to:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✔ Add new tasks  
+✔ Edit existing tasks  
+✔ Delete tasks  
+✔ See priority-based color badges  
+✔ Receive toast notifications for actions
+
+---
+
+## 🚀 Features
+
+- Add tasks with **priority selection**
+- Edit tasks with pre-filled input values
+- Delete tasks with toast alerts
+- Validation on task name and priority selection
+- Priority colors:  
+  - **High** → Red  
+  - **Medium** → Yellow  
+  - **Low** → Green
+
+---
+
+## 📦 Technologies Used
+
+- **React** – UI library  
+- **Vite** – Frontend tooling  
+- **SweetAlert2** – Toast notifications  
+- **Bootstrap** – UI styling
+
+---
+
+## 🛠 Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/dev-priyanshipatel/TODO_LIST.git
+2.Navigate into project
+
+cd TODO_LIST
+
+
+3. Install dependencies
+
+npm install
+
+
+4. Start the development server
+
+npm run dev
+
+
+5. Open in browser
+Visit: http://localhost:3000 (default Vite port)
+
+📁 Project Structure
+
+TODO_LIST/
+├── public/
+│   └── images/      # background and static assets
+├── src/
+│   ├── App.jsx      # main component
+│   └── index.jsx    # entry point
+├── package.json
+└── README.md
